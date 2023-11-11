@@ -18,6 +18,7 @@ Tiek apskatītas uztura/sabalansētas ēdienkartes mobilas lietotnes:
 
 * **Lifesum** ir vēl viena uztura lietotne, kas ļauj lietotājiem plānot ēdienkārtas, izsekot uzturvērtības un uzraudzīt svaru. Tas piedāvā arī veselības un fitnesa padomus.
 
+{Pagaidam analīze notiek Google Sheet formātā [Fails](https://docs.google.com/spreadsheets/d/14rYE1LaclAuS8wUd5PzBctVmKE4_QQRFag4diDyu6ms/edit?usp=sharing) }
 <h1>Tehniskais risinājums</h1>
 <h2>Prasības</h2>
 Prasības tiek sadalītas pēc sistēmas moduļa.
