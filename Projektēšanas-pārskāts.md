@@ -23,7 +23,7 @@ Tiek apskatītas uztura/sabalansētas ēdienkartes mobilas lietotnes:
 <h2>Prasības</h2>
 Prasības tiek sadalītas pēc sistēmas moduļa.
 
-1. Lietotājs var 
+{Tā pat, analīze un diskusija notiek Google Sheet formātā }
 <h2>Algoritms</h2>
 <h2>Konceptu modelis</h2>
 <h2>Tehnoloģijas steks</h2>
