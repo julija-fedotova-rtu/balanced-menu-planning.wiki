@@ -20,7 +20,7 @@ Tiek apskatītas uztura/sabalansētas ēdienkartes mobilas lietotnes:
 
 <h1>Tehniskais risinājums</h1>
 <h2>Prasības</h2>
-Prasības tiek sadalītas pēc 
+Prasības tiek sadalītas pēc sistēmas moduļa.
 1. Lietotājs var 
 <h2>Algoritms</h2>
 <h2>Konceptu modelis</h2>
